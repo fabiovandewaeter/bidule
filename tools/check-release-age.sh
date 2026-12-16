@@ -69,3 +69,6 @@ if (( failed )); then
     exit 1
 fi
 echo "✅ OK"
+
+echo "npm audit signatures"
+npm audit signatures
